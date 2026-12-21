@@ -63,3 +63,7 @@ Loader 支持检查新版本，可按需开启自动更新。插件沿用原 ID 
 ## 致谢
 
 实现参考了 [doer.ee 的文章](https://doer.ee/blog/ai/codex-desktop-locked-after-chatgpt-quota-with-a-custom-provider)和 [Codex Script Loader 插件规范](https://github.com/JHees/codex-script-loader/blob/main/docs/PLUGIN_SPEC.md)。本项目由社区独立维护，署名与使用条款见 [NOTICE](NOTICE.md) 和 [LICENSE](LICENSE)。
+
+## 社区支持
+
+感谢 [LINUX DO 社区](https://linux.do) 对开源分享的支持。
