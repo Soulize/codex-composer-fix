@@ -63,3 +63,7 @@ The plugin retains up to 480 events locally. Entries include selected quota fiel
 ## Credits
 
 Based on [doer.ee's write-up](https://doer.ee/blog/ai/codex-desktop-locked-after-chatgpt-quota-with-a-custom-provider) and the [Codex Script Loader plugin specification](https://github.com/JHees/codex-script-loader/blob/main/docs/PLUGIN_SPEC.md). This is an independent community plugin. See [NOTICE](NOTICE.md) and [LICENSE](LICENSE) for attribution and terms.
+
+## Community
+
+Thanks to the [LINUX DO community](https://linux.do) for supporting open-source sharing.
