@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "local.codex-custom-provider-composer-fix",
+  "name": "Codex Composer Fix",
+  "version": "1.0.7",
+  "description": "Keeps the Codex Desktop composer available for custom API providers when ChatGPT subscription usage reaches its limit.",
+  "author": "Soulize",
+  "main": "index.js",
+  "scope": "renderer",
+  "runAt": "document-start",
+  "documentation": "README.md",
+  "settings": {
+    "mode": "page",
+    "pageId": "main",
+    "title": "Quota diagnostics"
+  },
+  "permissions": [
+    "dom",
+    "local-storage",
+    "settings"
+  ],
+  "integrity": "sha256-86f8b09a03e423f8a8825dbb252591b2129a1a4cb8a182b16d4f639d12634460",
+  "update": {
+    "provider": "github-releases",
+    "repository": "Soulize/codex-composer-fix",
+    "asset": "codex-composer-fix-{version}.zip"
+  }
+}
